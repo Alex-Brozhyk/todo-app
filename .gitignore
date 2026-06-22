@@ -1,0 +1,104 @@
+# ============================================================
+#  .gitignore for todo/
+#  Covers: .NET 10 backend (todo-back) + Angular 22 (todo-front)
+# ============================================================
+
+# ────────────────────────────────────────────────────────────
+#  ⚠️  SECURITY WARNING
+#  appsettings.json містить пароль від MySQL та JWT-ключ.
+#  Заміни реальні значення на плейсхолдери перед коммітом,
+#  або додай у .env / User Secrets та розкоментуй рядок нижче:
+# ────────────────────────────────────────────────────────────
+# todo-back/appsettings.json
+
+
+# ============================================================
+#  .NET / C#  (todo-back)
+# ============================================================
+
+# Збірка
+todo-back/bin/
+todo-back/obj/
+
+# Visual Studio
+todo-back/.vs/
+todo-back/**/*.suo
+todo-back/**/*.user
+todo-back/**/*.userosscache
+todo-back/**/*.sln.docstates
+
+# Rider / JetBrains
+todo-back/.idea/
+
+# VS Code
+todo-back/.vscode/
+
+# Тестові результати
+todo-back/TestResults/
+todo-back/**/*.ncrunch*
+
+# NuGet
+todo-back/*.nupkg
+todo-back/packages/
+
+# Entity Framework migrations (якщо не хочеш коммітити авто-міграції)
+# todo-back/Migrations/
+
+# Publish
+todo-back/publish/
+
+
+# ============================================================
+#  Node.js / Angular  (todo-front)
+# ============================================================
+
+# Залежності — ніколи не коммітяться (npm install відновить)
+todo-front/node_modules/
+
+# Папка збірки Angular
+todo-front/dist/
+
+# Кеш Angular CLI (esbuild / vite)
+todo-front/.angular/
+
+# Логи
+todo-front/npm-debug.log*
+todo-front/yarn-debug.log*
+todo-front/yarn-error.log*
+
+# Sass cache
+todo-front/.sass-cache/
+
+# Environment-файли з реальними ключами (якщо використовуєш)
+# todo-front/src/environments/environment.prod.ts
+
+
+# ============================================================
+#  OS-файли
+# ============================================================
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Linux
+*~
+
+
+# ============================================================
+#  IDE / Редактори (кореневий рівень)
+# ============================================================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+.history/
